@@ -1,38 +1,79 @@
-# MoonFlix
+# Fullstack MERN Movie App
 
-    Fullstack Responsive Movie Website 2022
+A full-stack movie application built using the MERN stack (MongoDB, Express, React, Node.js).
 
-# Video tutorial
+## Project Structure
 
-[Part 1](https://youtu.be/j-Sn1b4OlLA)<br>
+The project is divided into two main folders:
 
-[Part 2](https://youtu.be/Q_uLi4f27Lc)<br>
+-   **client**: Contains the React frontend application.
+-   **server**: Contains the Node.js/Express backend application.
 
-# Resource
+## Prerequisites
 
-[Create React App](https://create-react-app.dev/)<br>
-[Material UI](https://create-react-app.dev/)<br>
-[Mongoose](https://mongoosejs.com/)<br>
-[ExpressJS](https://expressjs.com/)<br>
-[Express Validator](https://express-validator.github.io/docs/)<br>
-[React Router](https://reactrouter.com/)<br>
-[Formik](https://formik.org/)<br>
-[Yup](https://github.com/jquense/yup/)<br>
-[Axios](https://axios-http.com/)<br>
-[ThemovieDB](https://www.themoviedb.org/)<br>
-[Swiper](https://swiperjs.com/)<br>
-[JWT](https://github.com/auth0/node-jsonwebtoken)<br>
+Before you begin, ensure you have met the following requirements:
 
-# Preview
+-   **Node.js**: Installed on your machine.
+-   **MongoDB**: A running MongoDB instance (local or Atlas).
 
-!["Fullstack Responsive Movie Website 2022"](https://user-images.githubusercontent.com/67447840/207322539-8fcd83e1-8424-4922-980c-91d20cdf761c.png "Fullstack Responsive Movie Website 2022")
+## Getting Started
 
-!["Fullstack Responsive Movie Website 2022"](https://user-images.githubusercontent.com/67447840/207322676-cbf56b14-8e23-4622-bbd9-76e6cbe619a8.png "Fullstack Responsive Movie Website 2022")
+### 1. Setup Server (Backend)
 
-!["Fullstack Responsive Movie Website 2022"](https://user-images.githubusercontent.com/67447840/207322838-09e075c4-7f47-4252-83e8-afdd633e1968.png "Fullstack Responsive Movie Website 2022")
+Navigate to the `server` directory:
 
-!["Fullstack Responsive Movie Website 2022"](https://user-images.githubusercontent.com/67447840/207322933-1b5cf238-0ec7-4adf-89eb-6b4fb3dcb996.png "Fullstack Responsive Movie Website 2022")
+```bash
+cd server
+```
 
-!["Fullstack Responsive Movie Website 2022"](https://user-images.githubusercontent.com/67447840/207323098-dfa74553-78a8-4809-a7a7-cd569c3b3f6c.png "Fullstack Responsive Movie Website 2022")
+Install dependencies:
 
-!["Fullstack Responsive Movie Website 2022"](https://user-images.githubusercontent.com/67447840/207323021-0b5657d2-8913-4b81-8c1b-d4ceef065ee6.png "Fullstack Responsive Movie Website 2022")
+```bash
+npm install
+# or
+yarn install
+```
+
+Create a `.env` file in the `server` directory and add your environment variables (e.g., MongoDB connection string, JWT secret).
+
+Start the server:
+
+```bash
+npm start
+```
+
+The server should now be running (default port is usually 5000 or specified in your `.env`).
+
+### 2. Setup Client (Frontend)
+
+Navigate to the `client` directory:
+
+```bash
+cd client
+```
+
+Install dependencies:
+
+```bash
+npm install
+# or
+yarn install
+```
+
+Start the client application:
+
+```bash
+npm start
+```
+
+The application should now be running on `http://localhost:3000`.
+
+## Features
+
+-   Browse movies
+-   View movie details
+-   (Add other features here based on application functionality)
+
+## License
+
+This project is licensed under the MIT License.
