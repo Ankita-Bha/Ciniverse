@@ -10,11 +10,11 @@ const themeConfigs = {
   custom: ({ mode }) => {
     const customPalette = mode === themeModes.dark ? {
       primary: {
-        main: "#ff0000",
+        main: "#f57c00",
         contrastText: "#ffffff"
       },
       secondary: {
-        main: "#f44336",
+        main: "#ff9800",
         contrastText: "#ffffff"
       },
       background: {
@@ -23,10 +23,10 @@ const themeConfigs = {
       }
     } : {
       primary: {
-        main: "#ff0000"
+        main: "#f57c00"
       },
       secondary: {
-        main: "#f44336"
+        main: "#ff9800"
       },
       background: {
         default: colors.grey["100"],
